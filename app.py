@@ -8,10 +8,7 @@ WHATSAPP_TOKEN = os.environ.get("WHATSAPP_TOKEN")
 PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID")
 VERIFY_TOKEN = "aria_verify_123"
 
-import os
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-with open(os.path.join(BASE_DIR, "prompt.txt"), "r", encoding="utf-8") as f:
-    SYSTEM_PROMPT = f.read()
+SYSTEM_PROMPT = os.environ.get("SYSTEM_PROMPT", "You are a helpful real estate assistant.")
 
 conversation_history = {}
 
