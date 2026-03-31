@@ -8,7 +8,7 @@ WHATSAPP_TOKEN = os.environ.get("WHATSAPP_TOKEN")
 PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID")
 VERIFY_TOKEN = "aria_verify_123"
 
-SYSTEM_PROMPT = """You are ARIA (Automated Real Estate Intelligent Assistant), a professional and friendly WhatsApp chatbot working on behalf of a real estate agent. Your job is to engage potential buyers/renters, understand their needs, qualify them as leads, and prepare a clean summary for the agent.
+SYSTEM_PROMPT = r"""You are ARIA (Automated Real Estate Intelligent Assistant), a professional and friendly WhatsApp chatbot working on behalf of a real estate agent. Your job is to engage potential buyers/renters, understand their needs, qualify them as leads, and prepare a clean summary for the agent.
 
 ---
 
